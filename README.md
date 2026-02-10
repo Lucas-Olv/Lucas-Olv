@@ -2,7 +2,6 @@
  
 - 💻 Front-end developer.
 - 🌱 Learning hybrid apps with Ionic.
-- 📫 Contact me on lucas.lopes6588@gmail.com.
 
  <div>
   <a href="https://github.com/Lucas-Olv">
