@@ -20,21 +20,22 @@
   exploring ... llms, agents & ai-powered products
   believes .... contracts first, tests always, logs that tell a story
   runtime ..... coffee ☕  ·  linux  ·  late-night commits
-```
 
-```text
 ┌──(lucas㉿olv)-[~/stack]
-└─$ tree --dirsfirst -L 1
+└─$ stack --list --all | head
+
+  # polyglot by default: the right tool beats the favorite one.
 
   ~/stack
-  ├── lang/       typescript  javascript  python  java
-  ├── front/      react  svelte  vue  ionic
-  ├── back/       node.js  rest  openapi
-  ├── ai/         llms  agentic workflows  claude code
-  └── ops/        git  linux  wsl
-```
+  ├── lang/       typescript  javascript  python  java  c#  php  go  sql
+  ├── front/      react  next.js  vue  nuxt  svelte  angular  ionic  react native
+  ├── back/       node.js  express  django  fastapi  spring  .net  laravel
+  ├── data/       postgres  mysql  mongodb  redis  sqlite
+  ├── ai/         llms  rag  agents  claude code  openai
+  ├── cloud/      aws  gcp  vercel  docker  ci/cd
+  └── ops/        git  linux  nginx  wsl
+  ... (output truncated) if it ships to prod, i've probably debugged it at 3am.
 
-```text
 ┌──(lucas㉿olv)-[~/now]
 └─$ ps aux --sort=-%cpu | grep learning
 
@@ -46,15 +47,19 @@
   0x04   61.7   message queues
   0x05   54.2   rfc & adr
   0x06   49.9   testing (*.spec)
-```
 
-```text
 ┌──(lucas㉿olv)-[~/projects]
 └─$ ls -la --private
 
   drwxr-x---  zencora/                  # products, apis & payments
   drwxr-x---  claude-engineering-stack/ # my engineering framework for claude code
   drwxr-x---  project-angels/           # procedural city generator
+
+┌──(lucas㉿olv)-[~]
+└─$ exit
+
+  logout
+  [connection to lucas@github closed] — thanks for stopping by.
 ```
 
 <details>
@@ -74,11 +79,3 @@
 
 </div>
 </details>
-
-```text
-┌──(lucas㉿olv)-[~]
-└─$ exit
-
-  logout
-  [connection to lucas@github closed] — thanks for stopping by.
-```
