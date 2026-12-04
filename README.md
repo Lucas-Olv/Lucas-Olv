@@ -1,28 +1,82 @@
- <h2>Hi! I am Lucas Lopes de Oliveira!</h2>
- 
-- 💻 Front-end developer.
-- 🌱 Learning hybrid apps with Ionic.
+<div align="center">
 
- <div>
-  <a href="https://github.com/Lucas-Olv">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Lucas-Olv&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-Olv&layout=compact&langs_count=10&theme=tokyonight"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+  <img alt="lucas@olv — terminal" src="./assets/terminal-dark.svg" width="100%">
+</picture>
+
 </div>
-<div style="display: inline_block;">
- <br>
- 
- <img align="center" alt="Lucas-HTML" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg">
- <img align="center" alt="Lucas-CSS" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg">
- <img align="center" alt="Lucas-TS" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg">
- <img align="center" alt="Lucas-ionic" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/ionic/ionic-original.svg">
-  <img align="center" alt="Lucas-react" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg">
- <img align="center" alt="Lucas-svelte" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/svelte/svelte-original.svg">
- <img align="center" alt="Lucas-vuejs" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg">
- <img align="center" alt="Lucas-java" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg">
- <img align="center" alt="Lucas-python" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg">
- </div>
 
- <!---
-Lucas-Olv/Lucas-Olv is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<br>
+
+```text
+┌──(lucas㉿olv)-[~/about]
+└─$ cat profile.conf
+
+  name ........ Lucas Lopes de Oliveira
+  role ........ full-stack developer
+  building .... zencora — digital products, end to end
+  believes .... contracts first, tests always, logs that tell a story
+  runtime ..... coffee ☕  ·  linux  ·  late-night commits
+```
+
+```text
+┌──(lucas㉿olv)-[~/stack]
+└─$ tree --dirsfirst -L 1
+
+  ~/stack
+  ├── lang/       typescript  javascript  python  java
+  ├── front/      react  svelte  vue  ionic
+  ├── back/       node.js  rest  openapi
+  ├── ai/         claude code  agentic workflows
+  └── ops/        git  linux  wsl
+```
+
+```text
+┌──(lucas㉿olv)-[~/now]
+└─$ ps aux --sort=-%cpu | grep learning
+
+  PID    %CPU   TASK
+  0x01   92.4   nest.js
+  0x02   88.1   openapi // contract-first apis
+  0x03   75.0   grafana · sentry · structured logs
+  0x04   61.7   message queues
+  0x05   54.2   rfc & adr
+  0x06   49.9   testing (*.spec)
+```
+
+```text
+┌──(lucas㉿olv)-[~/projects]
+└─$ ls -la --private
+
+  drwxr-x---  zencora/                  # products, apis & payments
+  drwxr-x---  claude-engineering-stack/ # my engineering framework for claude code
+  drwxr-x---  project-angels/           # procedural city generator
+```
+
+<details>
+<summary><code>$ ./telemetry --github</code></summary>
+<br>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lucas-Olv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=e6edf3&icon_color=7d8590&ring_color=e6edf3">
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Lucas-Olv&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=1f2328&icon_color=656d76&ring_color=1f2328">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-Olv&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=e6edf3">
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-Olv&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=1f2328">
+</picture>
+
+</div>
+</details>
+
+```text
+┌──(lucas㉿olv)-[~]
+└─$ exit
+
+  logout
+  [connection to lucas@github closed] — thanks for stopping by.
+```
