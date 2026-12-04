@@ -15,8 +15,9 @@
 └─$ cat profile.conf
 
   name ........ Lucas Lopes de Oliveira
-  role ........ full-stack developer
+  role ........ software engineer — full-stack & applied ai
   building .... zencora — digital products, end to end
+  exploring ... llms, agents & ai-powered products
   believes .... contracts first, tests always, logs that tell a story
   runtime ..... coffee ☕  ·  linux  ·  late-night commits
 ```
@@ -29,7 +30,7 @@
   ├── lang/       typescript  javascript  python  java
   ├── front/      react  svelte  vue  ionic
   ├── back/       node.js  rest  openapi
-  ├── ai/         claude code  agentic workflows
+  ├── ai/         llms  agentic workflows  claude code
   └── ops/        git  linux  wsl
 ```
 
@@ -38,6 +39,7 @@
 └─$ ps aux --sort=-%cpu | grep learning
 
   PID    %CPU   TASK
+  0x00   99.9   applied ai // llms & agents in production
   0x01   92.4   nest.js
   0x02   88.1   openapi // contract-first apis
   0x03   75.0   grafana · sentry · structured logs
